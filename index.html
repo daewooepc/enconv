@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily English Conversation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Daily English Conversation</h1>
+            <p class="subtitle">매일 새로운 영어 회화 문장을 만나보세요</p>
+        </header>
+
+        <main>
+            <div class="card">
+                <div class="date-display">
+                    <span id="current-date"></span>
+                </div>
+                
+                <div class="sentence-container">
+                    <div class="sentence-box">
+                        <p id="english-sentence" class="english-sentence"></p>
+                        <p id="korean-translation" class="korean-translation"></p>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <button id="new-sentence-btn" class="btn-primary">
+                        <span class="btn-icon">🎲</span>
+                        새로운 문장 보기
+                    </button>
+                    <button id="favorite-btn" class="btn-secondary">
+                        <span class="btn-icon">❤️</span>
+                        즐겨찾기
+                    </button>
+                </div>
+
+                <div class="progress-info">
+                    <p id="progress-text"></p>
+                </div>
+            </div>
+
+            <div class="favorites-section">
+                <h3>즐겨찾기한 문장들</h3>
+                <div id="favorites-list" class="favorites-list"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>매일 영어 공부를 통해 실력을 향상시켜보세요! 💪</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
